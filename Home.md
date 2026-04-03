@@ -10,22 +10,22 @@ Built with **Laravel 12 (Backend)** and **React 19 (Frontend)**.
 
 ## Table of Contents
 
-* [[Features](https://chatgpt.com/c/69c81dd8-39cc-83e9-a2c9-b29780a708c2#-features)](#-features)
-* [[Technologies](https://chatgpt.com/c/69c81dd8-39cc-83e9-a2c9-b29780a708c2#-technologies)](#-technologies)
-* [[Requirements](https://chatgpt.com/c/69c81dd8-39cc-83e9-a2c9-b29780a708c2#-requirements)](#-requirements)
-* [[Installation](https://chatgpt.com/c/69c81dd8-39cc-83e9-a2c9-b29780a708c2#-installation)](#-installation)
-* [[Configuration](https://chatgpt.com/c/69c81dd8-39cc-83e9-a2c9-b29780a708c2#-configuration)](#-configuration)
-* [[Usage](https://chatgpt.com/c/69c81dd8-39cc-83e9-a2c9-b29780a708c2#-usage)](#-usage)
-* [[Project Structure](https://chatgpt.com/c/69c81dd8-39cc-83e9-a2c9-b29780a708c2#-project-structure)](#-project-structure)
-* [[Documentation](https://chatgpt.com/c/69c81dd8-39cc-83e9-a2c9-b29780a708c2#-documentation)](#-documentation)
-* [[API](https://chatgpt.com/c/69c81dd8-39cc-83e9-a2c9-b29780a708c2#-api)](#-api)
-* [[Users and Roles](https://chatgpt.com/c/69c81dd8-39cc-83e9-a2c9-b29780a708c2#-users-and-roles)](#-users-and-roles)
-* [[Authentication](https://chatgpt.com/c/69c81dd8-39cc-83e9-a2c9-b29780a708c2#-authentication)](#-authentication)
-* [[Interactive Map](https://chatgpt.com/c/69c81dd8-39cc-83e9-a2c9-b29780a708c2#-interactive-map)](#-interactive-map)
-* [[Important Notes](https://chatgpt.com/c/69c81dd8-39cc-83e9-a2c9-b29780a708c2#-important-notes)](#-important-notes)
-* [[Contributing](https://chatgpt.com/c/69c81dd8-39cc-83e9-a2c9-b29780a708c2#-contributing)](#-contributing)
-* [[License](https://chatgpt.com/c/69c81dd8-39cc-83e9-a2c9-b29780a708c2#-license)](#-license)
-* [[Contact](https://chatgpt.com/c/69c81dd8-39cc-83e9-a2c9-b29780a708c2#-contact)](#-contact)
+- [Features](#features)
+- [Technologies](#technologies)
+- [Requirements](#requirements)
+- [Installation](#installation)
+- [Configuration](#configuration)
+- [Usage](#usage)
+- [Project Structure](#project-structure)
+- [Documentation](#documentation)
+- [API](#api)
+- [Users and Roles](#users-and-roles)
+- [Authentication](#authentication)
+- [Interactive Map](#interactive-map)
+- [Important Notes](#important-notes)
+- [Contributing](#contributing)
+- [License](#license)
+- [Contact](#contact)
 
 ---
 
