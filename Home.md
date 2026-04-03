@@ -351,14 +351,14 @@ proyectoecoturismo2@gmail.com
 
 ##Screenshots
 #Map View
-<img width="1919" height="908" alt="image" src="https://github.com/user-attachments/assets/de9322ee-edec-432e-bd3e-37887c4fe95e" />
+<img width="1919" height="500" alt="image" src="https://github.com/user-attachments/assets/de9322ee-edec-432e-bd3e-37887c4fe95e" />
 
 #Admin Panel
-<img width="1919" height="913" alt="image" src="https://github.com/user-attachments/assets/a466efcf-cf67-4670-86b9-81a86a40a37a" />
+<img width="1919" height="500" alt="image" src="https://github.com/user-attachments/assets/a466efcf-cf67-4670-86b9-81a86a40a37a" />
 
 
 #Reservations
-<img width="1919" height="910" alt="image" src="https://github.com/user-attachments/assets/c839cad2-e56c-45d6-ab0f-59f148ea1b0e" />
+<img width="1919" height="500" alt="image" src="https://github.com/user-attachments/assets/c839cad2-e56c-45d6-ab0f-59f148ea1b0e" />
 
 
 
