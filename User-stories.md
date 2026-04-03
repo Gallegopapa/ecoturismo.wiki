@@ -1,4 +1,4 @@
-# 📦 Module: Authentication
+#  Module: Authentication
 
 ---
 
@@ -190,7 +190,7 @@ On application load or route change, the frontend calls the token verification e
 
 ---
 
-# 📦 Module: User Profile
+#  Module: User Profile
 
 ---
 
@@ -410,7 +410,7 @@ As a visitor, I want to explore and view ecohotel details to be able to find lod
 
 ---
 
-# 📦 Module: Reservations (User)
+#  Module: Reservations (User)
 
 ---
 
@@ -505,7 +505,7 @@ As an authenticated user, I want to cancel one of my pending reservations so tha
 
 ---
 
-# 📦 Module: Reviews and Ratings
+#  Module: Reviews and Ratings
 
 ---
 
@@ -601,7 +601,7 @@ As an authenticated user, I want to delete my own review; as an admin, I want to
 
 ---
 
-# 📦 Module: Favorites
+#  Module: Favorites
 
 ---
 
@@ -638,7 +638,7 @@ As an authenticated user, I want to save places to my favorites list to be able 
 
 ---
 
-# 📦 Module: Company Dashboard
+#  Module: Company Dashboard
 
 ---
 
@@ -787,7 +787,7 @@ As a company user, I want to view statistics for my reservations to be able to u
 
 ---
 
-# 📦 Module: Administration Panel
+#  Module: Administration Panel
 
 ---
 
@@ -940,7 +940,7 @@ As an admin, I want to view all reservations across all places to be able to mon
 
 ---
 
-# 📦 Module: Contact and Messaging
+#  Module: Contact and Messaging
 
 ---
 
