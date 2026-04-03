@@ -4,9 +4,11 @@
 
 ## Base URL
 
-```
+### Development
 http://localhost:8000/api
-```
+
+### Production
+https://sgallevo.dev/
 
 ---
 
@@ -25,6 +27,10 @@ Content-Type: application/json
 ---
 
 ## Public Endpoints
+- Auth
+- Places
+- Categories
+- Contacts
 
 ### 1. User Registration
 
@@ -207,6 +213,11 @@ Content-Type: application/json
 ---
 
 ## Protected Endpoints (Token Required)
+- Auth
+- Profile
+- Reservations
+- Reviews
+- Favorites
 
 ### Authentication
 
