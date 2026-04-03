@@ -349,7 +349,7 @@ proyectoecoturismo2@gmail.com
 
 ---
 
-##Screenshots
+## Screenshots
 
 #Map View
 <img width="1919" height="500" alt="image" src="https://github.com/user-attachments/assets/de9322ee-edec-432e-bd3e-37887c4fe95e" />
