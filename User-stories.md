@@ -9,7 +9,7 @@
 | **Role** | Visitor (unauthenticated) |
 | **Priority** | High |
 
-> "As a visitor, I want to register a new account to be able to access personalized features such as reservations, favorites and reviews."
+As a visitor, I want to register a new account to be able to access personalized features such as reservations, favorites and reviews.
 
 ### Description
 The visitor completes the registration form with username, email, password and password confirmation. The system validates all fields, creates the account and returns a Bearer token that logs the user in immediately.
@@ -53,7 +53,7 @@ The visitor completes the registration form with username, email, password and p
 | **Role** | Registered User / Company User / Admin |
 | **Priority** | High |
 
-> "As a registered user, I want to log in with my email or username to be able to access my account and perform authenticated actions."
+As a registered user, I want to log in with my email or username to be able to access my account and perform authenticated actions.
 
 ### Description
 The user enters their identifier (email or username) and password. The system authenticates the user, invalidates previous tokens and returns a new Bearer token along with the user profile including role indicators.
@@ -94,7 +94,7 @@ The user enters their identifier (email or username) and password. The system au
 | **Role** | Authenticated User / Company User / Admin |
 | **Priority** | High |
 
-> "As an authenticated user, I want to log out so that my session is terminated and my account is protected on shared devices."
+As an authenticated user, I want to log out so that my session is terminated and my account is protected on shared devices.
 
 ### Description
 The user triggers logout. The system revokes the current Bearer token (or all tokens) and the frontend clears the `localStorage` session.
@@ -128,7 +128,7 @@ The user triggers logout. The system revokes the current Bearer token (or all to
 | **Role** | Registered User |
 | **Priority** | Medium |
 
-> "As a registered user, I want to recover access to my account via email to be able to reset a forgotten password without losing my data."
+As a registered user, I want to recover access to my account via email to be able to reset a forgotten password without losing my data.
 
 ### Description
 The user provides their registered email. The system sends a reset link. The user clicks the link and sets a new password.
@@ -164,7 +164,7 @@ The user provides their registered email. The system sends a reset link. The use
 | **Role** | Frontend Application (internal use) |
 | **Priority** | Medium |
 
-> "As a frontend application, I want to verify whether the stored token is still valid to be able to automatically redirect unauthenticated users to the login page."
+As a frontend application, I want to verify whether the stored token is still valid to be able to automatically redirect unauthenticated users to the login page.
 
 ### Description
 On application load or route change, the frontend calls the token verification endpoint. If the token is valid, the user continues. If not, the frontend clears the session and redirects to login.
@@ -201,7 +201,7 @@ On application load or route change, the frontend calls the token verification e
 | **Role** | Authenticated User |
 | **Priority** | Medium |
 
-> "As an authenticated user, I want to view my profile information to be able to confirm that my stored data is correct."
+As an authenticated user, I want to view my profile information to be able to confirm that my stored data is correct.
 
 ### Preconditions
 - User is authenticated.
@@ -230,7 +230,7 @@ On application load or route change, the frontend calls the token verification e
 | **Role** | Authenticated User |
 | **Priority** | Medium |
 
-> "As an authenticated user, I want to update my username, email and phone number so that my contact information is up to date."
+As an authenticated user, I want to update my username, email and phone number so that my contact information is up to date.
 
 ### Description
 The user edits one or more profile fields and submits. Without a photo, the request uses `PUT /api/profile` (JSON). With a new photo, it uses `POST /api/profile` with FormData and the `_method=PUT` override for Laravel compatibility.
@@ -266,7 +266,7 @@ The user edits one or more profile fields and submits. Without a photo, the requ
 | **Role** | Authenticated User |
 | **Priority** | Medium |
 
-> "As an authenticated user, I want to change my password to be able to maintain the security of my account."
+As an authenticated user, I want to change my password to be able to maintain the security of my account.
 
 ### Preconditions
 - User is authenticated.
@@ -295,7 +295,7 @@ The user edits one or more profile fields and submits. Without a photo, the requ
 | **Role** | Authenticated User |
 | **Priority** | Low |
 
-> "As an authenticated user, I want to permanently delete my account so that my data is removed from the platform."
+As an authenticated user, I want to permanently delete my account so that my data is removed from the platform.
 
 ### Preconditions
 - User is authenticated.
@@ -318,7 +318,7 @@ The user edits one or more profile fields and submits. Without a photo, the requ
 
 ---
 
-# 📦 Module: Places and Ecohotels Exploration
+# Module: Places and Ecohotels Exploration
 
 ---
 
@@ -329,7 +329,7 @@ The user edits one or more profile fields and submits. Without a photo, the requ
 | **Role** | Visitor / Authenticated User |
 | **Priority** | High |
 
-> "As a visitor, I want to explore the list of ecotourism places to be able to discover destinations in Risaralda."
+As a visitor, I want to explore the list of ecotourism places to be able to discover destinations in Risaralda.
 
 ### Preconditions
 - `GET /api/places` and `GET /api/categories` are available.
@@ -358,7 +358,7 @@ The user edits one or more profile fields and submits. Without a photo, the requ
 | **Role** | Visitor / Authenticated User |
 | **Priority** | High |
 
-> "As a visitor, I want to view the detail page of a place to be able to see its full description, photos, available schedules, reviews and make a reservation."
+As a visitor, I want to view the detail page of a place to be able to see its full description, photos, available schedules, reviews and make a reservation.
 
 ### Preconditions
 - `GET /api/places/{id}`, `GET /api/places/{id}/schedules` and `GET /api/places/{id}/reviews` are available.
@@ -387,7 +387,7 @@ The user edits one or more profile fields and submits. Without a photo, the requ
 | **Role** | Visitor / Authenticated User |
 | **Priority** | High |
 
-> "As a visitor, I want to explore and view ecohotel details to be able to find lodging options in Risaralda."
+As a visitor, I want to explore and view ecohotel details to be able to find lodging options in Risaralda.
 
 ### Preconditions
 - `GET /api/ecohotels` and `GET /api/ecohotels/{id}` are available.
@@ -421,7 +421,7 @@ The user edits one or more profile fields and submits. Without a photo, the requ
 | **Role** | Authenticated User |
 | **Priority** | High |
 
-> "As an authenticated user, I want to book a visit to an ecotourism place to be able to secure my spot on a specific date and time."
+As an authenticated user, I want to book a visit to an ecotourism place to be able to secure my spot on a specific date and time.
 
 ### Preconditions
 - User is authenticated.
@@ -456,7 +456,7 @@ The user edits one or more profile fields and submits. Without a photo, the requ
 | **Role** | Authenticated User |
 | **Priority** | High |
 
-> "As an authenticated user, I want to view the list of all my reservations to be able to track the status of my past and future visits."
+As an authenticated user, I want to view the list of all my reservations to be able to track the status of my past and future visits.
 
 ### Preconditions
 - User is authenticated.
@@ -483,7 +483,7 @@ The user edits one or more profile fields and submits. Without a photo, the requ
 | **Role** | Authenticated User |
 | **Priority** | Medium |
 
-> "As an authenticated user, I want to cancel one of my pending reservations so that the time slot is freed and the company is notified."
+As an authenticated user, I want to cancel one of my pending reservations so that the time slot is freed and the company is notified.
 
 ### Preconditions
 - User is authenticated.
@@ -516,7 +516,7 @@ The user edits one or more profile fields and submits. Without a photo, the requ
 | **Role** | Authenticated User |
 | **Priority** | High |
 
-> "As an authenticated user, I want to leave a rating and comment for a place or ecohotel I visited to be able to help other travelers make informed decisions."
+As an authenticated user, I want to leave a rating and comment for a place or ecohotel I visited to be able to help other travelers make informed decisions.
 
 ### Preconditions
 - User is authenticated.
@@ -551,7 +551,7 @@ The user edits one or more profile fields and submits. Without a photo, the requ
 | **Role** | Authenticated User |
 | **Priority** | Medium |
 
-> "As an authenticated user, I want to update my existing review to be able to correct or refine my rating and comment."
+As an authenticated user, I want to update my existing review to be able to correct or refine my rating and comment.
 
 ### Preconditions
 - User is authenticated.
@@ -579,7 +579,7 @@ The user edits one or more profile fields and submits. Without a photo, the requ
 | **Role** | Authenticated User / Admin |
 | **Priority** | Medium |
 
-> "As an authenticated user, I want to delete my own review; as an admin, I want to delete any review to be able to remove inappropriate content from the platform."
+As an authenticated user, I want to delete my own review; as an admin, I want to delete any review to be able to remove inappropriate content from the platform.
 
 ### Preconditions
 - User is authenticated.
@@ -612,7 +612,7 @@ The user edits one or more profile fields and submits. Without a photo, the requ
 | **Role** | Authenticated User |
 | **Priority** | Medium |
 
-> "As an authenticated user, I want to save places to my favorites list to be able to quickly access destinations I am interested in revisiting."
+As an authenticated user, I want to save places to my favorites list to be able to quickly access destinations I am interested in revisiting.
 
 ### Preconditions
 - User is authenticated.
@@ -649,7 +649,7 @@ The user edits one or more profile fields and submits. Without a photo, the requ
 | **Role** | Company User |
 | **Priority** | High |
 
-> "As a company user, I want to log in and access the company dashboard at `/company/dashboard` to be able to manage my assigned places and reservations."
+As a company user, I want to log in and access the company dashboard at `/company/dashboard` to be able to manage my assigned places and reservations.
 
 ### Preconditions
 - An admin has created the company user and assigned at least one place.
@@ -678,7 +678,7 @@ The user edits one or more profile fields and submits. Without a photo, the requ
 | **Role** | Company User |
 | **Priority** | High |
 
-> "As a company user, I want to view and update the information of my assigned places so that the listings are accurate and up to date."
+As a company user, I want to view and update the information of my assigned places so that the listings are accurate and up to date.
 
 ### Preconditions
 - Company user is authenticated.
@@ -707,7 +707,7 @@ The user edits one or more profile fields and submits. Without a photo, the requ
 | **Role** | Company User |
 | **Priority** | High |
 
-> "As a company user, I want to configure the operating schedules of my places so that the reservation system only allows bookings during valid hours."
+As a company user, I want to configure the operating schedules of my places so that the reservation system only allows bookings during valid hours.
 
 ### Preconditions
 - Company user is authenticated.
@@ -736,7 +736,7 @@ The user edits one or more profile fields and submits. Without a photo, the requ
 | **Role** | Company User |
 | **Priority** | High |
 
-> "As a company user, I want to view all reservations for my places and accept or reject them to be able to efficiently manage the visitor flow."
+As a company user, I want to view all reservations for my places and accept or reject them to be able to efficiently manage the visitor flow.
 
 ### Preconditions
 - Company user is authenticated.
@@ -766,7 +766,7 @@ The user edits one or more profile fields and submits. Without a photo, the requ
 | **Role** | Company User |
 | **Priority** | Medium |
 
-> "As a company user, I want to view statistics for my reservations to be able to understand demand trends and make informed operational decisions."
+As a company user, I want to view statistics for my reservations to be able to understand demand trends and make informed operational decisions.
 
 ### Preconditions
 - Company user is authenticated.
@@ -798,7 +798,7 @@ The user edits one or more profile fields and submits. Without a photo, the requ
 | **Role** | Admin |
 | **Priority** | High |
 
-> "As an admin, I want to create, view, update and delete ecotourism places so that the platform's destination catalog remains accurate."
+As an admin, I want to create, view, update and delete ecotourism places so that the platform's destination catalog remains accurate.
 
 ### Preconditions
 - User is authenticated with `is_admin = true`.
@@ -828,7 +828,7 @@ The user edits one or more profile fields and submits. Without a photo, the requ
 | **Role** | Admin |
 | **Priority** | High |
 
-> "As an admin, I want to manage ecohotel listings so that visitors have access to accurate lodging information."
+As an admin, I want to manage ecohotel listings so that visitors have access to accurate lodging information.
 
 ### Preconditions
 - User is authenticated with `is_admin = true`.
@@ -855,7 +855,7 @@ The user edits one or more profile fields and submits. Without a photo, the requ
 | **Role** | Admin |
 | **Priority** | High |
 
-> "As an admin, I want to create and manage user accounts including company users to be able to control who has access to the platform and to which places."
+As an admin, I want to create and manage user accounts including company users to be able to control who has access to the platform and to which places.
 
 ### Preconditions
 - User is authenticated with `is_admin = true`.
@@ -889,7 +889,7 @@ The user edits one or more profile fields and submits. Without a photo, the requ
 | **Role** | Admin |
 | **Priority** | Medium |
 
-> "As an admin, I want to maintain the list of predefined rejection reasons so that company users have appropriate options when rejecting a reservation."
+As an admin, I want to maintain the list of predefined rejection reasons so that company users have appropriate options when rejecting a reservation.
 
 ### Preconditions
 - User is authenticated with `is_admin = true`.
@@ -918,7 +918,7 @@ The user edits one or more profile fields and submits. Without a photo, the requ
 | **Role** | Admin |
 | **Priority** | Medium |
 
-> "As an admin, I want to view all reservations across all places to be able to monitor platform activity and resolve disputes."
+As an admin, I want to view all reservations across all places to be able to monitor platform activity and resolve disputes.
 
 ### Preconditions
 - User is authenticated with `is_admin = true`.
@@ -951,7 +951,7 @@ The user edits one or more profile fields and submits. Without a photo, the requ
 | **Role** | Visitor / Authenticated User |
 | **Priority** | Low |
 
-> "As a visitor, I want to send a contact message to the platform administrators to be able to report issues or request information."
+As a visitor, I want to send a contact message to the platform administrators to be able to report issues or request information.
 
 ### Preconditions
 - The contact form is accessible at `/contact` or `/contacto`.
