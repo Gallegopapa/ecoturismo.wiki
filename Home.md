@@ -1,7 +1,6 @@
 # Risaralda Ecoturismo
 <img width="1919" height="500" alt="image" src="https://github.com/user-attachments/assets/2f8be0af-cd73-48f0-98ef-b23449d985aa" />
 
-# Risaralda EcoTurismo
 
 Web platform for the promotion and management of ecotourism destinations in Risaralda, Colombia.
 Built with **Laravel 12 (Backend)** and **React 19 (Frontend)**.
