@@ -19,6 +19,10 @@
 <img width="567" height="480" alt="image" src="https://github.com/user-attachments/assets/49c7773d-fe03-4f38-89c2-807b99fb4b03" />
 
 
+***Class diagram***
+
+![Diagrama de clases drawio](https://github.com/user-attachments/assets/559f47e4-9c38-4320-897d-02dd58ce43d3)
+<img width="803" height="341" alt="diagrama de clases drawio" src="https://github.com/user-attachments/assets/f10b6b86-78e7-4f56-a5c5-ec347dce61ce" />
 
 
 ***Navigation diagram***
