@@ -868,9 +868,9 @@ As an admin, I want to create and manage user accounts including company users t
 |----|--------------|---------|---------|
 | AC1 | User is admin | `GET /api/admin/users` is called | All users are returned with HTTP 200 |
 | AC2 | Admin provides valid data with `tipo_usuario='empresa'` and a places array | `POST /api/admin/users` is called | Company user is created with place assignments and system returns HTTP 201 |
-| AC4 | `user_id` is valid | `PUT /api/admin/users/{user}` is called | User is updated and system returns HTTP 200 |
-| AC5 | `user_id` is valid | `DELETE /api/admin/users/{user}` is called | User is deleted and system returns HTTP 200 |
-| AC6 | User is not admin | Any admin user endpoint is called | System returns HTTP 403 |
+| AC3 | `user_id` is valid | `PUT /api/admin/users/{user}` is called | User is updated and system returns HTTP 200 |
+| AC4 | `user_id` is valid | `DELETE /api/admin/users/{user}` is called | User is deleted and system returns HTTP 200 |
+| AC5 | User is not admin | Any admin user endpoint is called | System returns HTTP 403 |
 
 ### Endpoints
 `GET /api/admin/users` · `POST /api/admin/users` · `PUT /api/admin/users/{user}` · `DELETE /api/admin/users/{user}`
